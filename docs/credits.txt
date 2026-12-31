@@ -1,0 +1,15 @@
+SandDepression — владелец текущего репозитория
+SandDepression — издатель текущего Release
+SandDepression — владелец сайта документации
+SandDepression — стратегия general.bat
+SandDepression — стратегия general (ALT).bat
+SandDepression — стратегия general (ALT2).bat
+SandDepression — стратегия general (ALT3).bat
+SandDepression — стратегия general (ALT4).bat
+SandDepression — стратегия general (ALT5).bat
+SandDepression — стратегия general (ALT6).bat
+SandDepression — стратегия general (ALT7).bat
+SandDepression — стратегия general (ALT8).bat
+SandDepression — стратегия general (ALT9).bat
+SandDepression — стратегия general (ALT10).bat
+SandDepression — стратегия general (ALT11).bat
